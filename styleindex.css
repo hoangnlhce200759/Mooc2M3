@@ -1,0 +1,93 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: white;
+}
+
+nav img {
+    display: block;
+    margin: 0 auto;
+    width: 140px;
+    opacity: .7;
+    height: auto;
+    border: 2px solid black;
+    border-radius: 5px;
+    transition: opacity;
+    transition-timing-function: .5s;
+    transition-delay: .2s;
+}
+
+nav img:hover {
+    opacity: 1;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  background-color: #c7c7c7c2;
+  padding: 8px;
+}
+
+nav li {
+    padding: 3px;
+    border-radius: 4px;
+    background-color: aqua;
+    border: 2px solid green;
+}
+
+header {
+    text-align: center;
+    padding: 1px;
+    margin-bottom: 20px;
+    background-color: blueviolet;
+    color: white;
+}
+
+.skip-link {
+    position: absolute;
+    z-index: 9999;
+    top: -40px;
+    padding: 5px;
+    border: 3px double rgb(108, 0, 0);
+    background-color: rgb(0, 128, 58);
+    color: #ffffff;
+}
+.skip-link:focus {
+    top: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  gap: 20px;
+}
+
+.flex {
+    display: flex;           /* bật flex */
+    justify-content: center; /* căn giữa ngang */
+    gap: 20px;               /* khoảng cách giữa các mục */
+    list-style: none;        /* bỏ ký hiệu chấm */
+    padding: 0;
+    margin: 0;
+}
+
+#xm1 {
+    width: 200px;
+    height: auto;
+}
+#ss1 {
+    width: 150px;
+    height: auto;
+}
+
+main img {
+    border: 3px solid black;
+    padding: 1px;
+    border-radius: 10px;
+}
+
+.grid div:nth-child(odd) img {
+    border-radius: 30px;
+}
